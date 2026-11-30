@@ -1,0 +1,1777 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI",
+      "icon": "󰚩"
+    },
+    {
+      "id": "labs",
+      "label": "Creative & Labs",
+      "icon": "󰙨"
+    },
+    {
+      "id": "workspace",
+      "label": "Workspace & Docs",
+      "icon": "󰈙"
+    },
+    {
+      "id": "dev",
+      "label": "Cloud & Dev",
+      "icon": "󰅩"
+    },
+    {
+      "id": "media",
+      "label": "Media, Home & Health",
+      "icon": "󰐌"
+    },
+    {
+      "id": "everyday",
+      "label": "Comms & Everyday",
+      "icon": "󰍡"
+    },
+    {
+      "id": "account",
+      "label": "Account & Perks",
+      "icon": "󰀄"
+    }
+  ],
+  "services": [
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "description": "AI chat, Deep Research, Canvas, and Tasks.",
+      "category": "ai",
+      "kind": "web",
+      "target": "https://gemini.google.com/app",
+      "badge": "Ge",
+      "color": "#4F8EF7",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "AI Pro higher limits",
+      "ultraNote": "AI Ultra highest limits",
+      "keywords": [
+        "ai",
+        "chat",
+        "deep research",
+        "canvas",
+        "assistant"
+      ],
+      "defaultPinned": true
+    },
+    {
+      "id": "gems",
+      "name": "Gemini Gems",
+      "description": "Custom instruction assistants and saved workflows inside Gemini.",
+      "category": "ai",
+      "kind": "web",
+      "target": "https://gemini.google.com/gems/view",
+      "badge": "Gm",
+      "color": "#7C6CF6",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "AI Pro custom Gems",
+      "ultraNote": "AI Ultra highest limits",
+      "keywords": [
+        "custom",
+        "assistants",
+        "prompts",
+        "gemini"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "notebook",
+      "name": "Gemini Notebook",
+      "description": "Grounded research notebooks, citations, and Audio Overviews.",
+      "category": "ai",
+      "kind": "web",
+      "target": "https://notebook.google/",
+      "badge": "Nb",
+      "color": "#34A853",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "NotebookLM Plus limits",
+      "ultraNote": "AI Ultra highest limits",
+      "keywords": [
+        "notebooklm",
+        "research",
+        "audio overview",
+        "sources",
+        "pdf"
+      ],
+      "defaultPinned": true
+    },
+    {
+      "id": "antigravity",
+      "name": "Antigravity Hub",
+      "description": "Local Antigravity desktop hub for multi-agent workflows.",
+      "category": "ai",
+      "kind": "local",
+      "target": "antigravity",
+      "badge": "Ag",
+      "color": "#D4AF63",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "AI Pro model access",
+      "ultraNote": "AI Ultra priority traffic",
+      "keywords": [
+        "agents",
+        "hub",
+        "local",
+        "desktop",
+        "coding"
+      ],
+      "defaultPinned": true
+    },
+    {
+      "id": "antigravity-ide",
+      "name": "Antigravity IDE",
+      "description": "Local agent-first development IDE for multi-agent coding.",
+      "category": "ai",
+      "kind": "local",
+      "target": "antigravity-ide",
+      "badge": "ID",
+      "color": "#C99A3B",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "AI Pro model access",
+      "ultraNote": "AI Ultra priority traffic",
+      "keywords": [
+        "ide",
+        "editor",
+        "code",
+        "local",
+        "agents"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "agy",
+      "name": "Antigravity CLI",
+      "description": "Launch the local agy agent CLI in a fresh terminal window.",
+      "category": "ai",
+      "kind": "terminal",
+      "target": "agy",
+      "badge": ">_",
+      "color": "#9E8242",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "AI Pro model access",
+      "ultraNote": "AI Ultra priority traffic",
+      "keywords": [
+        "cli",
+        "terminal",
+        "foot",
+        "agy",
+        "agents"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "antigravity-remote",
+      "name": "Antigravity Remote",
+      "description": "Web Remote Control portal for connected Antigravity hosts.",
+      "category": "ai",
+      "kind": "web",
+      "target": "https://antigravity.google.com/",
+      "badge": "AR",
+      "color": "#6BA4F7",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "AI Pro remote access",
+      "ultraNote": "AI Ultra priority access",
+      "keywords": [
+        "remote",
+        "control",
+        "antigravity",
+        "web"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "aistudio",
+      "name": "Google AI Studio",
+      "description": "Prompt workbench, API keys, and rapid frontier model testing.",
+      "category": "ai",
+      "kind": "web",
+      "target": "https://aistudio.google.com/",
+      "badge": "AS",
+      "color": "#5E97F6",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "Developer AI workbench",
+      "ultraNote": "Higher developer limits",
+      "keywords": [
+        "api",
+        "keys",
+        "prompts",
+        "models",
+        "developer"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "aimode",
+      "name": "Search AI Mode",
+      "description": "Deep-reasoning AI search directly inside Google Search.",
+      "category": "ai",
+      "kind": "web",
+      "target": "https://www.google.com/search?udm=50",
+      "badge": "AI",
+      "color": "#4285F4",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "AI Pro deep reasoning",
+      "ultraNote": "AI Ultra deep reasoning",
+      "keywords": [
+        "search",
+        "google search",
+        "ai mode",
+        "deep search"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "flow",
+      "name": "Google Flow",
+      "description": "AI filmmaking, Veo video studio, Whisk remixing, and ImageFX.",
+      "category": "labs",
+      "kind": "web",
+      "target": "https://flow.google.com/",
+      "badge": "Fl",
+      "color": "#E37400",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "Flow & Veo credits",
+      "ultraNote": "Highest Veo & FX limits",
+      "keywords": [
+        "veo",
+        "video",
+        "whisk",
+        "imagefx",
+        "film",
+        "creative",
+        "labs"
+      ],
+      "defaultPinned": true
+    },
+    {
+      "id": "flowmusic",
+      "name": "Flow Music",
+      "description": "Generative music and audio creation studio (formerly MusicFX).",
+      "category": "labs",
+      "kind": "web",
+      "target": "https://www.flowmusic.app/",
+      "badge": "FM",
+      "color": "#D9468F",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "AI Pro creative credits",
+      "ultraNote": "AI Ultra creative credits",
+      "keywords": [
+        "music",
+        "audio",
+        "musicfx",
+        "sound",
+        "labs"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "genie",
+      "name": "Project Genie",
+      "description": "Interactive real-time 3D world generation on Google Labs.",
+      "category": "labs",
+      "kind": "web",
+      "target": "https://labs.google/fx/projectgenie",
+      "badge": "Gn",
+      "color": "#8E5CF6",
+      "plans": [
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "AI Ultra Labs access",
+      "keywords": [
+        "worlds",
+        "3d",
+        "deepmind",
+        "genie",
+        "labs"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "playground",
+      "name": "Playground",
+      "description": "Prompt-to-playable mini-games and interactive prototyping.",
+      "category": "labs",
+      "kind": "web",
+      "target": "https://playground.google/",
+      "badge": "Pg",
+      "color": "#00A884",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "Google Labs access",
+      "ultraNote": "AI Ultra Labs access",
+      "keywords": [
+        "games",
+        "prototype",
+        "sandbox",
+        "labs"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "stitch",
+      "name": "Stitch",
+      "description": "AI UI design canvas turning prompts into screens and layouts.",
+      "category": "labs",
+      "kind": "web",
+      "target": "https://stitch.google.com/",
+      "badge": "St",
+      "color": "#2F80ED",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "ui",
+        "design",
+        "frontend",
+        "wireframe",
+        "labs"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "pomelli",
+      "name": "Pomelli",
+      "description": "Brand-DNA campaign and visual asset generator by Google Labs.",
+      "category": "labs",
+      "kind": "web",
+      "target": "https://labs.google.com/pomelli/about",
+      "badge": "Pm",
+      "color": "#F06292",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "brand",
+        "marketing",
+        "graphics",
+        "labs"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "dreambeans",
+      "name": "Dreambeans",
+      "description": "Proactive overnight AI visual inspiration experiment by Labs.",
+      "category": "labs",
+      "kind": "web",
+      "target": "https://labs.google/dreambeans",
+      "badge": "Db",
+      "color": "#B06AB3",
+      "plans": [
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "AI Ultra Labs access",
+      "keywords": [
+        "morning",
+        "proactive",
+        "inspiration",
+        "labs"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "labs",
+      "name": "Google Labs",
+      "description": "All active Google Labs experiments, including Opal and FX.",
+      "category": "labs",
+      "kind": "web",
+      "target": "https://labs.google/",
+      "badge": "Lb",
+      "color": "#1A73E8",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "experiments",
+        "opal",
+        "fx",
+        "mariner",
+        "beta"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "description": "Email inbox, search, labels, and smart replies.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://mail.google.com/",
+      "badge": "M",
+      "color": "#EA4335",
+      "plans": [
+        "one",
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "Pooled cloud storage",
+      "proNote": "Gemini in Gmail · 2 TB pool",
+      "ultraNote": "AI Inbox · Expanded storage",
+      "keywords": [
+        "mail",
+        "email",
+        "inbox",
+        "messages"
+      ],
+      "defaultPinned": true
+    },
+    {
+      "id": "calendar",
+      "name": "Google Calendar",
+      "description": "Schedules, reminders, and shared family calendars.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://calendar.google.com/",
+      "badge": "31",
+      "color": "#4285F4",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "events",
+        "schedule",
+        "appointments",
+        "family"
+      ],
+      "defaultPinned": true
+    },
+    {
+      "id": "drive",
+      "name": "Google Drive",
+      "description": "Cloud files, backups, and shared folders.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://drive.google.com/",
+      "badge": "Dr",
+      "color": "#34A853",
+      "plans": [
+        "one",
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "Pooled cloud storage",
+      "proNote": "2 TB pooled storage",
+      "ultraNote": "Expanded Ultra storage",
+      "keywords": [
+        "files",
+        "storage",
+        "folders",
+        "cloud",
+        "backup"
+      ],
+      "defaultPinned": true
+    },
+    {
+      "id": "docs",
+      "name": "Google Docs",
+      "description": "Word processing, collaboration, and document drafting.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://docs.google.com/document/",
+      "badge": "Do",
+      "color": "#4285F4",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "Gemini in Docs",
+      "ultraNote": "Gemini in Docs",
+      "keywords": [
+        "documents",
+        "writing",
+        "word",
+        "text"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "sheets",
+      "name": "Google Sheets",
+      "description": "Spreadsheets, budgets, charts, and formula tools.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://docs.google.com/spreadsheets/",
+      "badge": "Sh",
+      "color": "#0F9D58",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "Gemini in Sheets",
+      "ultraNote": "Gemini in Sheets",
+      "keywords": [
+        "spreadsheets",
+        "excel",
+        "budget",
+        "tables"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "slides",
+      "name": "Google Slides",
+      "description": "Presentation decks and visual handouts.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://docs.google.com/presentation/",
+      "badge": "Sl",
+      "color": "#F4B400",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "presentations",
+        "decks",
+        "powerpoint"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "vids",
+      "name": "Google Vids",
+      "description": "Workspace video creation and storyboarding.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://docs.google.com/videos/",
+      "badge": "Vd",
+      "color": "#7E57C2",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "Gemini in Vids",
+      "ultraNote": "Gemini in Vids",
+      "keywords": [
+        "video",
+        "workspace",
+        "storyboard"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "keep",
+      "name": "Google Keep",
+      "description": "Quick notes, checklists, voice memos, and pinned reminders.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://keep.google.com/",
+      "badge": "Kp",
+      "color": "#FBBC04",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "notes",
+        "lists",
+        "memos",
+        "scratchpad"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "tasks",
+      "name": "Google Tasks",
+      "description": "Personal to-do lists synced across Calendar and Gmail.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://tasks.google.com/",
+      "badge": "Tk",
+      "color": "#4285F4",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "todo",
+        "checklist",
+        "reminders"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "contacts",
+      "name": "Google Contacts",
+      "description": "Address book, phone numbers, and synced family contacts.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://contacts.google.com/",
+      "badge": "Ct",
+      "color": "#1A73E8",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "people",
+        "address book",
+        "phone"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "forms",
+      "name": "Google Forms",
+      "description": "Surveys, signups, and response sheets.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://docs.google.com/forms/",
+      "badge": "Fo",
+      "color": "#673AB7",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "surveys",
+        "questionnaires",
+        "signups"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "drawings",
+      "name": "Google Drawings",
+      "description": "Lightweight diagrams, charts, and vector sketches.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://docs.google.com/drawings/",
+      "badge": "Dw",
+      "color": "#DB4437",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "diagrams",
+        "charts",
+        "vector"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "sites",
+      "name": "Google Sites",
+      "description": "Simple personal and project web pages.",
+      "category": "workspace",
+      "kind": "web",
+      "target": "https://sites.google.com/",
+      "badge": "Si",
+      "color": "#3F51B5",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "website",
+        "pages",
+        "wiki"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "cloud",
+      "name": "Google Cloud Console",
+      "description": "Cloud projects, OAuth clients, APIs, and infrastructure.",
+      "category": "dev",
+      "kind": "web",
+      "target": "https://console.cloud.google.com/",
+      "badge": "GC",
+      "color": "#4285F4",
+      "plans": [
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "Monthly Cloud API credits",
+      "keywords": [
+        "gcp",
+        "oauth",
+        "apis",
+        "console",
+        "projects"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "cloud-billing",
+      "name": "Cloud Credits & Billing",
+      "description": "Google Cloud billing, budgets, and API credit tracking.",
+      "category": "dev",
+      "kind": "web",
+      "target": "https://console.cloud.google.com/billing",
+      "badge": "$$",
+      "color": "#0F9D58",
+      "plans": [
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "Monthly Ultra API credits",
+      "keywords": [
+        "billing",
+        "credits",
+        "quota",
+        "gemini api",
+        "budget"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "colab",
+      "name": "Google Colab",
+      "description": "Hosted Python and Jupyter notebooks with cloud compute.",
+      "category": "dev",
+      "kind": "web",
+      "target": "https://colab.research.google.com/",
+      "badge": "Co",
+      "color": "#F9AB00",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "Colab Pro compute",
+      "ultraNote": "Expanded GPU compute",
+      "keywords": [
+        "jupyter",
+        "python",
+        "gpu",
+        "notebooks",
+        "compute"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "firebase",
+      "name": "Firebase Studio",
+      "description": "Cloud development workspace and full-stack app builder.",
+      "category": "dev",
+      "kind": "web",
+      "target": "https://firebase.studio/",
+      "badge": "Fb",
+      "color": "#FF6F00",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "idx",
+        "hosting",
+        "backend",
+        "studio",
+        "dev"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "devprogram",
+      "name": "Developer Program",
+      "description": "Google Developer Program profile, learning, and perks.",
+      "category": "dev",
+      "kind": "web",
+      "target": "https://developers.google.com/program",
+      "badge": "DP",
+      "color": "#34A853",
+      "plans": [
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "Developer Program perks",
+      "ultraNote": "Developer Premium included",
+      "keywords": [
+        "developers",
+        "perks",
+        "program",
+        "android studio"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "fonts",
+      "name": "Google Fonts",
+      "description": "Open-source typefaces and Material icons for print and web.",
+      "category": "dev",
+      "kind": "web",
+      "target": "https://fonts.google.com/",
+      "badge": "Aa",
+      "color": "#E91E63",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "typography",
+        "icons",
+        "typefaces",
+        "print"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "description": "Video streaming, subscriptions, and playlists.",
+      "category": "media",
+      "kind": "web",
+      "target": "https://www.youtube.com/",
+      "badge": "YT",
+      "color": "#FF0000",
+      "plans": [
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "YouTube Premium included",
+      "keywords": [
+        "video",
+        "premium",
+        "family",
+        "streaming",
+        "jump ahead"
+      ],
+      "defaultPinned": true
+    },
+    {
+      "id": "ytmusic",
+      "name": "YouTube Music",
+      "description": "Music streaming, playlists, and library.",
+      "category": "media",
+      "kind": "web",
+      "target": "https://music.youtube.com/",
+      "badge": "YM",
+      "color": "#E53935",
+      "plans": [
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "YouTube Music included",
+      "keywords": [
+        "music",
+        "songs",
+        "playlists",
+        "audio"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "ytstudio",
+      "name": "YouTube Studio",
+      "description": "Channel dashboard, video uploads, and playlists.",
+      "category": "media",
+      "kind": "web",
+      "target": "https://studio.youtube.com/",
+      "badge": "YS",
+      "color": "#CC0000",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "creator",
+        "uploads",
+        "channel",
+        "analytics"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "photos",
+      "name": "Google Photos",
+      "description": "Photo and video library, albums, memories, and backup.",
+      "category": "media",
+      "kind": "web",
+      "target": "https://photos.google.com/",
+      "badge": "Ph",
+      "color": "#F4B400",
+      "plans": [
+        "one",
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "Pooled cloud storage",
+      "proNote": "2 TB · Magic Editor",
+      "ultraNote": "Expanded storage · GenAI",
+      "keywords": [
+        "pictures",
+        "albums",
+        "memories",
+        "remix",
+        "backup"
+      ],
+      "defaultPinned": true
+    },
+    {
+      "id": "home",
+      "name": "Google Home",
+      "description": "Smart home devices, cameras, and automation routines.",
+      "category": "media",
+      "kind": "web",
+      "target": "https://home.google.com/",
+      "badge": "Hm",
+      "color": "#34A853",
+      "plans": [
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "Home Premium included",
+      "keywords": [
+        "nest",
+        "cameras",
+        "smart home",
+        "automation",
+        "security"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "health",
+      "name": "Google Health",
+      "description": "Health, fitness, sleep, and wellness tracking.",
+      "category": "media",
+      "kind": "web",
+      "target": "https://health.google/",
+      "badge": "Hl",
+      "color": "#00ACC1",
+      "plans": [
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "Health Premium included",
+      "keywords": [
+        "fitbit",
+        "fitness",
+        "sleep",
+        "wellness",
+        "coaching"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "gtv",
+      "name": "Google TV",
+      "description": "Purchased movies, watchlist, shows, and Create Hub.",
+      "category": "media",
+      "kind": "web",
+      "target": "https://tv.google/",
+      "badge": "TV",
+      "color": "#4285F4",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "movies",
+        "shows",
+        "watchlist",
+        "streaming"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "play",
+      "name": "Google Play",
+      "description": "Android apps, games, books, and Play subscriptions.",
+      "category": "media",
+      "kind": "web",
+      "target": "https://play.google.com/",
+      "badge": "Pl",
+      "color": "#00C853",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "android",
+        "apps",
+        "store",
+        "books",
+        "games"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "playbooks",
+      "name": "Google Play Books",
+      "description": "Your Play Books library, uploads, audiobooks, and web reader.",
+      "category": "media",
+      "kind": "web",
+      "target": "https://play.google.com/books",
+      "badge": "PB",
+      "color": "#039BE5",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "ebooks",
+        "audiobooks",
+        "reader",
+        "library",
+        "play books"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "messages",
+      "name": "Google Messages",
+      "description": "SMS and RCS texting paired directly with your Android phone.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://messages.google.com/web/",
+      "badge": "Ms",
+      "color": "#1A73E8",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "sms",
+        "rcs",
+        "text",
+        "phone"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "voice",
+      "name": "Google Voice",
+      "description": "Calls, voicemails, transcripts, and Google Voice texting.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://voice.google.com/",
+      "badge": "Vo",
+      "color": "#00897B",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "phone",
+        "call",
+        "voicemail",
+        "sms",
+        "number"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "meet",
+      "name": "Google Meet",
+      "description": "Video calls, screen sharing, and quick meeting links.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://meet.google.com/",
+      "badge": "Mt",
+      "color": "#00AC47",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "video call",
+        "conference",
+        "meeting"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "chat",
+      "name": "Google Chat",
+      "description": "Direct messages and group spaces.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://chat.google.com/",
+      "badge": "Ch",
+      "color": "#00A859",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "dm",
+        "messaging",
+        "spaces"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "maps",
+      "name": "Google Maps",
+      "description": "Directions, saved places, traffic, and local businesses.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://maps.google.com/",
+      "badge": "Mp",
+      "color": "#34A853",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "navigation",
+        "directions",
+        "places",
+        "gps"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "mymaps",
+      "name": "Google My Maps",
+      "description": "Custom layered maps, pins, and trip routes.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://www.google.com/maps/d/",
+      "badge": "MM",
+      "color": "#2E7D32",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "custom map",
+        "pins",
+        "routes",
+        "layers"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "earth",
+      "name": "Google Earth",
+      "description": "3D satellite globe, maps, and spatial exploration.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://earth.google.com/web/",
+      "badge": "Ea",
+      "color": "#26A69A",
+      "plans": [
+        "ultra"
+      ],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "Gemini in Google Earth",
+      "keywords": [
+        "globe",
+        "satellite",
+        "geography",
+        "spatial"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "translate",
+      "name": "Google Translate",
+      "description": "Fast text, document, and webpage translation.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://translate.google.com/",
+      "badge": "Tr",
+      "color": "#4285F4",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "language",
+        "dictionary",
+        "greek",
+        "hebrew",
+        "latin"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "scholar",
+      "name": "Google Scholar",
+      "description": "Academic articles, citations, and library search.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://scholar.google.com/",
+      "badge": "Sc",
+      "color": "#3367D6",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "academic",
+        "papers",
+        "citations",
+        "research",
+        "library"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "books",
+      "name": "Google Books",
+      "description": "Full-text book search, previews, and personal bookshelves.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://books.google.com/",
+      "badge": "Bk",
+      "color": "#4285F4",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "reading",
+        "library",
+        "ebooks",
+        "previews"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "news",
+      "name": "Google News",
+      "description": "Top headlines, local news, and topic briefings.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://news.google.com/",
+      "badge": "Nw",
+      "color": "#1A73E8",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "headlines",
+        "articles",
+        "current events"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "finance",
+      "name": "Google Finance",
+      "description": "Market indexes, watchlists, and stock lookup.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://www.google.com/finance/",
+      "badge": "Fi",
+      "color": "#137333",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "stocks",
+        "markets",
+        "economy",
+        "watchlist"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "travel",
+      "name": "Google Travel",
+      "description": "Flights, hotels, price tracking, and trip itineraries.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://www.google.com/travel/",
+      "badge": "Tv",
+      "color": "#1A73E8",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "flights",
+        "hotels",
+        "trips",
+        "vacation"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "trends",
+      "name": "Google Trends",
+      "description": "Search interest charts and rising topic comparisons.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://trends.google.com/",
+      "badge": "Td",
+      "color": "#4285F4",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "analytics",
+        "interest",
+        "topics",
+        "search volume"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "alerts",
+      "name": "Google Alerts",
+      "description": "Automated email alerts when topics appear on the web.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://www.google.com/alerts",
+      "badge": "Al",
+      "color": "#F9AB00",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "monitor",
+        "notifications",
+        "mentions"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "arts",
+      "name": "Arts & Culture",
+      "description": "Museums, high-resolution artworks, and historical archives.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://artsandculture.google.com/",
+      "badge": "AC",
+      "color": "#8E24AA",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "museums",
+        "history",
+        "paintings",
+        "exhibits"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "webstore",
+      "name": "Chrome Web Store",
+      "description": "Browser extensions and themes for Chrome Beta.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://chromewebstore.google.com/",
+      "badge": "CW",
+      "color": "#4285F4",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "extensions",
+        "chrome",
+        "addons"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "search",
+      "name": "Google Search",
+      "description": "Classic Google web search.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://www.google.com/",
+      "badge": "G",
+      "color": "#4285F4",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "web",
+        "google",
+        "find"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "lens",
+      "name": "Google Lens",
+      "description": "Visual image search, OCR text lookup, and object identification.",
+      "category": "everyday",
+      "kind": "web",
+      "target": "https://www.google.com/?olud",
+      "badge": "Ln",
+      "color": "#4285F4",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "visual search",
+        "image search",
+        "ocr",
+        "camera",
+        "lens"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "one",
+      "name": "Google One",
+      "description": "Google membership hub, cloud storage, backups, and support.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://one.google.com/",
+      "badge": "1",
+      "color": "#4285F4",
+      "plans": [
+        "one",
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "Google One hub",
+      "proNote": "Google AI Pro hub",
+      "ultraNote": "Google AI Ultra hub",
+      "keywords": [
+        "subscription",
+        "ultra",
+        "membership",
+        "backup"
+      ],
+      "defaultPinned": true
+    },
+    {
+      "id": "benefits",
+      "name": "Ultra Benefits",
+      "description": "Review and activate perks included in your Google plan.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://one.google.com/benefits",
+      "badge": "★",
+      "color": "#D4AF63",
+      "plans": [
+        "one",
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "Google One perks",
+      "proNote": "AI Pro member perks",
+      "ultraNote": "All AI Ultra perks",
+      "keywords": [
+        "perks",
+        "credits",
+        "youtube",
+        "home",
+        "health",
+        "colab"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "storage",
+      "name": "Storage Manager",
+      "description": "Storage breakdown and cleanup across Drive, Photos, and Gmail.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://one.google.com/storage",
+      "badge": "TB",
+      "color": "#34A853",
+      "plans": [
+        "one",
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "Google One storage",
+      "proNote": "2 TB storage pool",
+      "ultraNote": "Expanded Ultra storage",
+      "keywords": [
+        "quota",
+        "cleanup",
+        "space",
+        "drive",
+        "photos"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "account",
+      "name": "Google Account",
+      "description": "Profile, personal info, data, and privacy settings.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://myaccount.google.com/",
+      "badge": "Ac",
+      "color": "#5F6368",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "profile",
+        "settings",
+        "privacy",
+        "manage"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "subscriptions",
+      "name": "Subscriptions",
+      "description": "All recurring Google plans, renewals, and billing history.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://myaccount.google.com/subscriptions",
+      "badge": "Sb",
+      "color": "#1A73E8",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "billing",
+        "plans",
+        "renewals",
+        "payments"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "family",
+      "name": "Google Family",
+      "description": "Manage your Google family group and shared subscriptions.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://myaccount.google.com/family/details",
+      "badge": "Fa",
+      "color": "#EA4335",
+      "plans": [
+        "one",
+        "pro",
+        "ultra"
+      ],
+      "oneNote": "Share with family",
+      "proNote": "Share plan with family",
+      "ultraNote": "Share Ultra with family",
+      "keywords": [
+        "household",
+        "family sharing",
+        "group",
+        "members"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "security",
+      "name": "Security Checkup",
+      "description": "Passkeys, 2FA, signed-in devices, and third-party access.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://myaccount.google.com/security",
+      "badge": "Se",
+      "color": "#34A853",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "2fa",
+        "passkeys",
+        "devices",
+        "login",
+        "oauth"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "passwords",
+      "name": "Password Manager",
+      "description": "Saved logins, passkeys, and password checkup.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://passwords.google.com/",
+      "badge": "Pw",
+      "color": "#FBBC04",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "logins",
+        "credentials",
+        "passkeys"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "wallet",
+      "name": "Google Wallet & Pay",
+      "description": "Payment cards, passes, transactions, and payment methods.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://wallet.google.com/",
+      "badge": "Wa",
+      "color": "#4285F4",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "pay",
+        "cards",
+        "passes",
+        "transactions",
+        "nfc"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "find",
+      "name": "Find Hub",
+      "description": "Locate, lock, or ring your Android phone and accessories.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://www.google.com/android/find",
+      "badge": "Fn",
+      "color": "#00A859",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "find my device",
+        "android",
+        "phone",
+        "track",
+        "lost"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "activity",
+      "name": "My Activity",
+      "description": "Search, YouTube, Location, and Gemini activity controls.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://myactivity.google.com/",
+      "badge": "My",
+      "color": "#78909C",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "history",
+        "privacy",
+        "logs",
+        "timeline"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "takeout",
+      "name": "Google Takeout",
+      "description": "Export and archive copies of your Google account data.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://takeout.google.com/",
+      "badge": "To",
+      "color": "#607D8B",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "export",
+        "backup",
+        "archive",
+        "download"
+      ],
+      "defaultPinned": false
+    },
+    {
+      "id": "store",
+      "name": "Google Store",
+      "description": "Google hardware orders, Pixel/Nest devices, and warranty.",
+      "category": "account",
+      "kind": "web",
+      "target": "https://store.google.com/",
+      "badge": "Sr",
+      "color": "#1A73E8",
+      "plans": [],
+      "oneNote": "",
+      "proNote": "",
+      "ultraNote": "",
+      "keywords": [
+        "hardware",
+        "pixel",
+        "nest",
+        "orders",
+        "devices"
+      ],
+      "defaultPinned": false
+    }
+  ]
+}

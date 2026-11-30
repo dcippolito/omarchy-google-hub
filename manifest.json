@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "omarchy-google-hub",
+  "name": "Google Hub",
+  "version": "1.0.0",
+  "author": "DC Ippolito",
+  "license": "MIT",
+  "homepage": "https://github.com/dcippolito/omarchy-google-hub",
+  "description": "Google offers dozens of separate tools and web apps, and it's hard to sort them all out. Google Hub puts 70+ Google services in one organized floating popup inside omarchy-shell: search by keyboard, launch as Omarchy web apps or browser tabs, pin favorites, add custom links, and adapt labels to your Google plan while following your live theme.",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "GoogleHub.qml"
+  }
+}
