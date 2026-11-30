@@ -18,7 +18,7 @@ Google offers dozens of separate tools and web apps, and it's hard to sort them 
 
 ## Installation
 
-No `sudo` or `pkexec` is required.
+No administrator or elevated privileges are required.
 
 ```bash
 omarchy plugin add https://github.com/dcippolito/omarchy-google-hub --enable
